@@ -19,9 +19,9 @@ topic_v2:
     internal-label: Personalization
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: d46d6ad64726b6a4fb07e10c081b08e7336f151a
+source-git-commit: 48373792b0f62d999a94fdf31977759d0b9c759a
 workflow-type: tm+mt
-source-wordcount: '1238'
+source-wordcount: '1439'
 ht-degree: 0%
 ---
 
@@ -85,7 +85,7 @@ Este flujo crea un nuevo correo electrónico y lo personaliza en la misma conver
 
 1. **Seleccione las secciones que desea personalizar**, como la línea de asunto o una sección del cuerpo, y revise las variantes generadas.
 
-   Volver a generar una variante si no cabe. El número de cohortes de personas no es fijo. Depende del grupo destinatario y de los datos.
+   Volver a generar una variante si no es adecuada. El número de cohortes de personas no es fijo. Depende del grupo destinatario y de los datos.
 
 1. **Guarde el correo electrónico**.
 
@@ -147,15 +147,39 @@ Seleccione **[!UICONTROL Personalizar correo electrónico]** del menú _Más_ de
 
 <!-- screenshot: "Personalized variants" grid showing persona cards with subject, headline, body, Preview, and the info-icon insight tooltip -->
 
-## Salida guardada y uso en un recorrido {#saved-output}
+## Usar salida guardada en un recorrido {#saved-output}
 
 Independientemente del flujo desde el que comience, la personalización genera un único _correo electrónico personalizado con IA_ almacenado en la biblioteca de IA. El correo electrónico contiene [contenido condicional](../content/conditional-content.md) bloques tecleados por persona. Para editar secciones, ábralo en [espacio de diseño visual](../content/email-authoring.md) y para obtener una vista previa de cómo se resuelve cada bloque con clave personal, usa **[!UICONTROL Simular contenido]**.
 
-Para usar el correo electrónico en un recorrido, agrega un [nodo Enviar correo electrónico](../marketing/action-nodes.md) y selecciona **[!UICONTROL Usar un correo electrónico personalizado con IA]**.
+El sistema agrega un correo electrónico personalizado con IA a un recorrido de forma diferente a un correo electrónico del árbol de programas. Lo selecciona de la biblioteca de IA dentro del nodo _Enviar correo electrónico_, establece una configuración de canal y se publica cuando publica el recorrido.
 
-![Realizar una acción - Enviar correo electrónico - Usar un correo electrónico personalizado con IA](../marketing/assets/person-action-node-email-source-personalized.png){width="450"}
+1. En el lienzo del recorrido, seleccione o agregue un nodo [_Realizar una acción_](../marketing/action-nodes.md#add-an-action-node) y establezca **[!UICONTROL Seleccionar acción]** en **[!UICONTROL Enviar correo electrónico]**.
 
-A continuación, seleccione el correo electrónico guardado. Aplique la configuración y las reglas empresariales al nodo como de costumbre.
+1. En _[!UICONTROL Origen del correo electrónico]_, seleccione **[!UICONTROL Usar un correo electrónico personalizado con IA]** y, a continuación, haga clic en **[!UICONTROL Seleccionar correo electrónico]**.
+
+   ![Realizar una acción - Enviar correo electrónico - Usar un correo electrónico personalizado con IA](../marketing/assets/person-action-node-email-source-personalized.png){width="450"}
+
+1. En el cuadro de diálogo _[!UICONTROL Seleccionar un correo electrónico generado por IA]_, active la casilla del correo electrónico que desee y haga clic en **[!UICONTROL Seleccionar]**.
+
+   El cuadro de diálogo enumera los correos electrónicos guardados en la biblioteca de IA.
+
+   ![Seleccionar un cuadro de diálogo de correo electrónico generado por IA](../marketing/assets/person-action-node-email-select-ai-generated.png){width="450" zoomable="yes"}
+
+1. En las propiedades del nodo, haga clic en **[!UICONTROL Editar correo electrónico]**.
+
+   El nodo ahora muestra el nombre del correo electrónico, que aparece bajo el recorrido en el árbol de programas con un icono rojo porque aún no se ha publicado.
+
+1. En la ficha **[!UICONTROL Acciones]**, seleccione la **[!UICONTROL configuración del canal de correo electrónico]**.
+
+   Esta configuración es necesaria para poder publicar el recorrido.
+
+   ![Pestaña Acciones con la configuración de canal de correo electrónico y el correo electrónico sin publicar bajo el recorrido en el árbol de programas](../marketing/assets/person-action-node-email-ai-channel-configuration.png){width="700" zoomable="yes"}
+
+1. Vuelva al recorrido y [publíquelo](../marketing/person-journeys.md#publish).
+
+Cuando se publica el recorrido, el correo electrónico personalizado con IA se publica con él y su icono debajo del recorrido en el árbol de programas cambia de rojo a verde. Si el icono no cambia de inmediato, actualice el árbol de programas.
+
+![Icono de correo electrónico verde mostrado después de publicar el recorrido](../marketing/assets/person-action-node-email-ai-published.png){width="350"}
 
 ## Comportamiento en tiempo de ejecución {#run-time-behavior}
 

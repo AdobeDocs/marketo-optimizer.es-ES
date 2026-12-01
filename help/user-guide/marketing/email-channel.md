@@ -18,14 +18,14 @@ topic_v2:
     internal-label: Optimization
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 8c2e4b17decc42fe5efe36f5bd50ebceacb5d8a1
+source-git-commit: 2c26dd06e5aad24308b3220ab2e276fbe8773730
 workflow-type: tm+mt
-source-wordcount: '2734'
+source-wordcount: '2830'
 ht-degree: 4%
 ---
 # Creación de correos electrónicos y adición a recorrido
 
-[!DNL Adobe Marketo Optimizer] ofrece a los especialistas en marketing B2B una experiencia moderna de creación y entrega de correo electrónico de nivel empresarial, para que pueda crear, publicar y enviar correos electrónicos desde sus programas y recorridos.
+[!DNL Adobe Marketo Optimizer] proporciona una experiencia moderna de creación y entrega de correo electrónico de nivel empresarial a los especialistas en marketing B2B, para que pueda crear, publicar y enviar correos electrónicos desde sus programas y recorridos.
 
 Los correos electrónicos son recursos independientes, por lo que no necesita un recorrido para crear uno. [Crea un correo electrónico](#create-email-from-programs) dentro de un programa o una de sus carpetas, [publícalo](#publish-email) cuando esté listo y, a continuación, [envíalo desde cualquier recorrido de ese programa](#add-email-from-journey).
 
@@ -60,7 +60,7 @@ El estado del correo electrónico determina la disponibilidad de la acción:
 
 Asegúrese de que la función de usuario incluya los siguientes [permisos de productos](../start/permissions-reference.md) para las tareas que realice:
 
-* **[!UICONTROL Ver programas B2B]** y **[!UICONTROL Ver carpetas B2B]** - Ver los programas y carpetas donde residen los correos electrónicos.
+* **[!UICONTROL Ver programas B2B]** y **[!UICONTROL Ver carpetas B2B]**: vea los programas y carpetas donde residen los correos electrónicos.
 * **[!UICONTROL Ver correos electrónicos B2B]** - Ver mensajes de correo electrónico.
 * **[!UICONTROL Administrar correos electrónicos B2B]** - Crear, editar, duplicar, cambiar el nombre, eliminar y publicar correos electrónicos.
 * **[!UICONTROL Administrar Recorridos de persona B2B]** - Agregar o reemplazar acciones de correo electrónico en un recorrido de persona. Para obtener acceso de solo lectura a los recorridos, use **[!UICONTROL Ver Recorridos de persona B2B]**.
@@ -202,7 +202,7 @@ Un correo electrónico de borrador tiene tres fichas: **[!UICONTROL Propiedades]
 
 1. Haga clic en **[!UICONTROL Editar cuerpo del correo electrónico]** para acceder a las herramientas de diseño visual y comenzar a [crear su contenido](../content/email-authoring.md).
 
-   También puede hacer clic en **[!UICONTROL Editor de código]** para codificar su propio contenido en HTML sin formato. Si tiene HTML existente para reutilizarlo en su diseño de correo electrónico, puede copiarlo y pegarlo en el editor.
+   También puede hacer clic en **[!UICONTROL Editor de código]** para codificar su propio contenido en HTML sin formato. Si tiene HTML existente para reutilizarlo en su diseño de correo electrónico, puede insertarlo en el editor.
 
 ### Comprobación de alertas {#alerts}
 
@@ -301,7 +301,16 @@ Puede utilizar el mismo correo electrónico en más de un recorrido. Cada vez qu
 
    * **[!UICONTROL Elegir un correo electrónico del árbol de programas]** - Elija esta opción para usar un correo electrónico publicado del programa del recorrido o de sus carpetas.
 
-   * **[!UICONTROL Usar un correo electrónico personalizado con IA]**: elija esta opción para usar un correo electrónico generado por IA. Estos correos electrónicos están optimizados para que los clientes de la bandeja de entrada asistida por IA fundamenten sus resúmenes y respuestas en sus ofertas y llamadas a la acción.
+   * **[!UICONTROL Usar un correo electrónico personalizado con IA]**: elija esta opción para usar un correo electrónico generado por IA. El correo electrónico agrupa variantes basadas en personas como contenido condicional, de modo que cada destinatario recibe automáticamente la versión que coincide con su persona cuando el recorrido la envía.
+
+   Las dos fuentes de correo electrónico funcionan de forma diferente en un recorrido:
+
+   | | Correo electrónico desde el árbol de programas | Correo electrónico personalizado con IA |
+   | --- | --- | --- |
+   | Elección | Cuadro de diálogo _[!UICONTROL Seleccionar correo electrónico]_, que enumera los correos electrónicos publicados del programa y sus carpetas | _[!UICONTROL Seleccione un cuadro de diálogo de correo electrónico generado por IA]_, que enumera los correos electrónicos guardados en la biblioteca de IA |
+   | Configuración de canal | Definido en el correo electrónico seleccionado | Seleccionado en la ficha **[!UICONTROL Acciones]** después de hacer clic en **[!UICONTROL Editar correo electrónico]** |
+   | Publicación | En cuanto lo seleccione | Al publicar el recorrido |
+   | Editando | Solo lectura | Editable con **[!UICONTROL Editar correo electrónico]** hasta que se publique el recorrido |
 
    ![Realizar una acción: origen del correo electrónico](./assets/person-action-node-email-source.png){width="600"}
 
@@ -325,7 +334,7 @@ Puede utilizar el mismo correo electrónico en más de un recorrido. Cada vez qu
 
    * **_correo electrónico personalizado con IA:_** En el cuadro de diálogo _[!UICONTROL Seleccionar un correo electrónico generado por IA]_, busque y seleccione el correo electrónico personalizado.
 
-     Seleccione un correo electrónico personalizado de la lista. El cuadro de diálogo enumera _los correos electrónicos personalizados con IA_ almacenados en la biblioteca de IA. Para obtener más información, consulte Personalizar el contenido del correo electrónico por persona.
+     Seleccione un correo electrónico personalizado de la lista. El cuadro de diálogo enumera _los correos electrónicos personalizados con IA_ almacenados en la biblioteca de IA. Para finalizar la configuración del correo electrónico, incluida su configuración de canal, consulte [Salida guardada y uso en un recorrido](../agents/personalize-content.md#saved-output).
 
      ![Seleccionar un cuadro de diálogo de correo electrónico generado por IA](./assets/person-action-node-email-select-ai-generated.png){width="450" zoomable="yes"}
 
