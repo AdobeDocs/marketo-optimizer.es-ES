@@ -19,9 +19,9 @@ topic_v2:
     internal-label: Personalization
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 2c26dd06e5aad24308b3220ab2e276fbe8773730
+source-git-commit: 48373792b0f62d999a94fdf31977759d0b9c759a
 workflow-type: tm+mt
-source-wordcount: '1440'
+source-wordcount: '1439'
 ht-degree: 0%
 ---
 
@@ -147,7 +147,7 @@ Seleccione **[!UICONTROL Personalizar correo electrónico]** del menú _Más_ de
 
 <!-- screenshot: "Personalized variants" grid showing persona cards with subject, headline, body, Preview, and the info-icon insight tooltip -->
 
-## Salida guardada y uso en un recorrido {#saved-output}
+## Usar salida guardada en un recorrido {#saved-output}
 
 Independientemente del flujo desde el que comience, la personalización genera un único _correo electrónico personalizado con IA_ almacenado en la biblioteca de IA. El correo electrónico contiene [contenido condicional](../content/conditional-content.md) bloques tecleados por persona. Para editar secciones, ábralo en [espacio de diseño visual](../content/email-authoring.md) y para obtener una vista previa de cómo se resuelve cada bloque con clave personal, usa **[!UICONTROL Simular contenido]**.
 
