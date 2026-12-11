@@ -19,11 +19,9 @@ topic_v2:
     internal-label: Personalization
 source-git-commit: 43b1b5ba8415d7a7f3291c12c3db4cc333b673c4
 workflow-type: tm+mt
-source-wordcount: 1464
+source-wordcount: '1464'
 ht-degree: 0%
-
 ---
-
 # Creación de audiencias para programas
 
 En [!DNL Adobe Marketo Optimizer], [_listas de personas_](../audiences/people-lists.md) definen la audiencia para los recorridos de personas, ya sea como listas dinámicas basadas en filtros que se actualizan automáticamente o como listas estáticas con pertenencia fija. Desde la [interfaz de chat](./chat-interface.md), la _creación de audiencias_ [habilidad](./skills.md) crea, adapta y edita listas de personas a través de una conversación guiada.
