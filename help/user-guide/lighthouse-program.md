@@ -3,9 +3,9 @@ title: Programa Marketo Optimizer Lighthouse
 description: Obtenga información acerca de los requisitos, el acceso, los derechos y los términos del programa Adobe Marketo Optimizer Lighthouse.
 index: false
 hide: true
-source-git-commit: 8ba4f440c4ff84e63763543227ca1842450cc1a7
+source-git-commit: 848af151a9f1069cd314ba16ed920b5c11e91a53
 workflow-type: tm+mt
-source-wordcount: '700'
+source-wordcount: '777'
 ht-degree: 2%
 ---
 # [!DNL Marketo Optimizer] programa de faro
@@ -22,7 +22,7 @@ Los clientes participantes reciben 90 días de acceso a [!DNL Adobe Marketo Opti
 
 Durante el programa, los participantes reciben:
 
-* Acceso a [!DNL Adobe Marketo Optimizer] en su propio entorno [!DNL Marketo Engage].
+* Acceso a [!DNL Marketo Optimizer] en su propio entorno [!DNL Marketo Engage].
 * Horario de oficina semanal con el equipo de Adobe.
 * Comunicaciones del programa con orientación y actualizaciones.
 
@@ -30,12 +30,20 @@ El programa está diseñado para ayudar a los clientes a configurar sus casos de
 
 ### Derechos del programa {#program-entitlements}
 
+Los siguientes derechos se aplican únicamente al programa Lighthouse.
+
 | Elemento | Asignación |
 | --- | --- |
-| Créditos de IA | 500,000 |
+| Créditos de IA para [!DNL Coworker] en [!DNL Marketo Optimizer] | 500,000 |
 | Creación de recursos | Hasta 25 recursos únicos por categoría, excepto correos electrónicos (hasta 50) |
 | Funciones | Todas las funciones incluidas en el producto |
 | Duración del programa | 90 días |
+
+>[!IMPORTANT]
+>
+>Los créditos de IA de este programa se aplican únicamente al uso de [!DNL Coworker] dentro de [!DNL Marketo Optimizer] durante el programa Lighthouse.
+>
+>La participación en el programa Lighthouse no incluye ni implica el derecho a [!DNL CX Enterprise] créditos de inteligencia artificial o a [!DNL CX Enterprise Coworker] créditos.
 
 Los límites de creación de recursos se aplican a las siguientes categorías:
 
@@ -118,6 +126,10 @@ Puede elegir entre lo siguiente:
 **¿Esto cuesta algo?**
 
 No se requiere ninguna compra para participar. El acceso continuo después del programa requiere una licencia de pago.
+
+**¿El programa Lighthouse incluye [!DNL CX Enterprise] créditos de IA?**
+
+No. El programa incluye créditos de IA para [!DNL Coworker] solo en [!DNL Marketo Optimizer], para usar durante el programa Lighthouse. La participación no incluye ni implica el derecho a [!DNL CX Enterprise] créditos de inteligencia artificial o a [!DNL CX Enterprise Coworker] créditos. Ver [Derechos del programa](#program-entitlements).
 
 **¿Con quién debo contactar para hacer preguntas?**
 
